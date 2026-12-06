@@ -3,6 +3,9 @@ class Solution {
         int m = nums1.length;
         int n = nums2.length;
 
+        if (m > n) {
+            return findMedianSortedArrays(nums2, nums1);
+        }
         return 0;
     }
 }
